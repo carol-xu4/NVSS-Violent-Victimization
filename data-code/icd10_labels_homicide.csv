@@ -1,0 +1,62 @@
+code,label
+X85,Assault by drugs/medicaments/biological substances
+X86,Assault by corrosive substance
+X87,Assault by pesticides
+X88,Assault by gases and vapours
+X89,Assault by other specified chemicals
+X90,Assault by unspecified chemical or noxious substance
+X91,"Assault by hanging, strangulation and suffocation"
+X92,Assault by drowning and submersion
+X93,Assault by handgun discharge
+X94,"Assault by rifle, shotgun and larger firearm discharge"
+X95,Assault by other and unspecified firearm discharge
+X96,Assault by explosive material
+X97,"Assault by smoke, fire and flames"
+X98,"Assault by steam, hot vapours and hot objects"
+X99,Assault by sharp object
+Y00,Assault by blunt object
+Y01,Assault by pushing from high place
+Y02,Assault by pushing/placing victim before moving object
+Y03,Assault by crashing of motor vehicle
+Y04,Assault by bodily force
+Y05,Sexual assault by bodily force
+Y06,Neglect and abandonment
+Y07,Other maltreatment syndromes
+Y079,Other maltreatment syndromes by unspecified person
+Y08,Assault by other specified means
+Y09,Assault by unspecified means
+Y35,Legal intervention
+S017,Multiple open wounds of head
+S018,Open wound of other parts of head
+S019,"Open wound of head, part unspecified"
+S069,Unspecified intracranial injury
+S099,Unspecified injury of head
+S119,"Open wound of neck, part unspecified"
+S199,Unspecified injury of neck
+S212,Open wound of posterior wall of thorax
+S219,"Open wound of thorax, part unspecified"
+S250,Injury of thoracic aorta
+S269,"Injury of heart, unspecified"
+S273,Other injuries of lung
+S318,Open wound of other/unspecified parts of abdomen or pelvis
+S361,Injury of liver and gallbladder
+S711,Open wound of thigh
+T07,Unspecified multiple injuries
+T071,Open wound of upper limb (see T11.1)
+T091,"Open wound of trunk, level unspecified"
+T099,Unspecified injury of trunk
+T111,"Open wound of upper limb, level unspecified"
+T131,"Open wound of lower limb, level unspecified"
+T141,Open wound of unspecified body region
+T149,"Injury, unspecified"
+T019,"Multiple open wounds, unspecified"
+T300,"Burn of unspecified body region, unspecified degree"
+T436,Poisoning by psychostimulants with abuse potential
+T509,Poisoning by other and unspecified drugs
+T71,Asphyxiation
+T910,Sequelae of open wound of head/neck/trunk
+I119,Hypertensive heart disease without heart failure
+I250,"Atherosclerotic cardiovascular disease, so described"
+I469,"Cardiac arrest, cause unspecified"
+J989,"Respiratory disorder, unspecified"
+R99,Other ill-defined and unspecified causes of mortality
